@@ -1,0 +1,11 @@
+joblib @ file:///home/conda/feedstock_root/build_artifacts/joblib_1748019130050/work
+numpy==1.24.4
+pandas==2.3.1
+python-dateutil==2.9.0.post0
+pytz==2025.2
+scikit-learn==1.7.1
+scikit-surprise==1.1.4
+scipy @ file:///C:/bld/scipy-split_1739790833536/work/dist/scipy-1.15.2-cp310-cp310-win_amd64.whl#sha256=4748853a0c723cda1fa2bdead847ba7c2443bde9cec3436e3e7243cfa54b55ff
+six==1.17.0
+threadpoolctl==3.6.0
+tzdata==2025.2

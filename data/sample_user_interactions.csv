@@ -1,0 +1,9 @@
+user_id,shoe_id,action_type,timestamp
+1,101,view,01-08-2025
+1,101,purchase,02-08-2025
+2,103,wishlist,03-08-2025
+3,102,view,02-08-2025
+3,104,view,03-08-2025
+4,105,purchase,01-08-2025
+5,101,view,04-08-2025
+5,103,view,05-08-2025

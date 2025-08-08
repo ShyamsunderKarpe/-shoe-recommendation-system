@@ -1,0 +1,6 @@
+shoe_id,brand,model,type,material,color,size,care_requirements
+101,Bata,ComfyWalk,Sports,Mesh,Black,8,Clean after each run
+102,Sparx,UltraRun,Sports,Mesh,White,9,Clean monthly
+103,Relaxo,ClassicLeather,Formal,Leather,Brown,8,Polish weekly
+104,Campus,FlexiStep,Sports,Mesh,Blue,7,Clean bi-weekly
+105,Liberty,TrailMaster,Outdoor,Leather,Green,8,Polish monthly
